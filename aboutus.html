@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - GlamPop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Rubik&display=swap');
+
+/* General Body Styling */
+body {
+  font-family: 'Rubik', sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #ffe0eb, #fff5f9);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar */
+.funky-navbar {
+  background-color: #ff66b2;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+  font-family: 'Pacifico', cursive;
+  color: #fff !important;
+  font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: bold;
+  margin-left: 15px;
+  transition: transform 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  transform: scale(1.1);
+  text-shadow: 1px 1px 5px #fff;
+}
+
+/* Hero Section */
+.hero {
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(to right, #ff66b2, #ffb347);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  animation: slideInTop 1s ease-out;
+}
+
+/* About Page Image */
+img {
+  border: 5px solid #ff66b2;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(255, 102, 178, 0.5);
+  transition: transform 0.5s ease;
+}
+
+img:hover {
+  transform: rotate(2deg) scale(1.02);
+}
+
+/* Footer */
+.funky-footer {
+  background-color: #ff66b2;
+  color: white;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn-funky {
+  background-color: #ff66b2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  border-radius: 30px;
+}
+
+.btn-funky:hover {
+  background-color: #e055a0;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(255, 102, 178, 0.4);
+}
+
+/* Animations */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes slideInTop {
+  0% {
+    transform: translateY(-100px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Fixes */
+@media screen and (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .navbar-nav .nav-link {
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+}
+
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg funky-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">GlamPop</a>
+    <ul class="navbar-nav ms-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+      <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="site.html">Sitemap</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="container py-5">
+  <h2 class="text-center mb-4">💖 About GlamPop</h2>
+  <p class="lead text-center px-4">
+    GlamPop is not just a jewelry brand — it's a movement of self-expression and colorful confidence.
+    We craft bold and funky accessories for those who want to stand out. Whether it's a neon ring,
+    boho bracelet, or statement necklace, every piece is handcrafted with joy and sparkle ✨.
+  </p>
+  <div class="text-center mt-4">
+    <img src="martin-de-arriba-uf_IDewI6iQ-unsplash.jpg" class="img-fluid rounded shadow" alt="GlamPop Studio" style="max-height: 400px;">
+  </div>
+</section>
+
+<footer class="text-center funky-footer">
+  <p>&copy; 2025 GlamPop. Be bold. Be funky. 💎</p>
+</footer>
+
+</body>
+</html>
